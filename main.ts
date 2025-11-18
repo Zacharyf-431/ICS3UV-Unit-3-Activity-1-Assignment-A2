@@ -10,7 +10,7 @@ let volume: number = 1000;
 // INPUT - None
 
 // PROCESS
-let sidelength: number = Math.cbrt(volume);
+let sidelength: number = volume ** (1/3);
 
 // OUTPUT
 console.log("The length and width and height of a cube with a volume of 1000 mm³ is " + sidelength + " mm")
